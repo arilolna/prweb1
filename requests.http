@@ -1,0 +1,22 @@
+### 1. GET Request
+GET https://dummyjson.com/products/1
+
+### 2. POST Request
+POST https://dummyjson.com/products/add
+Content-Type: application/json
+
+{
+  "title": "Фотоапарат Canon",
+  "price": 1200
+}
+
+### 3. PUT Request
+PUT https://dummyjson.com/products/1
+Content-Type: application/json
+
+{
+  "title": "Оновлений Canon"
+}
+
+### 4. DELETE Request
+DELETE https://dummyjson.com/products/1
